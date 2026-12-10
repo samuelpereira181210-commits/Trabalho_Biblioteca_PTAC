@@ -29,7 +29,7 @@ function App() {
     <>
      <Header emprestimo={emprestimos.length}></Header>
      <main className='bg-gray-300'>
-      
+      {<FilterBar generos={generos} generoBuscar={buscaGenero} setBuscaGenero={setBuscaGenero}></FilterBar>}
      </main>
     </>
   )
