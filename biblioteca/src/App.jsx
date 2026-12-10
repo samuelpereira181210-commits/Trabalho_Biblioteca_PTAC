@@ -34,6 +34,7 @@ function App() {
       <LoanPanel emprestimosFeitos={emprestimos} devolucao={devolucao}></LoanPanel>
       <BookGrid livros={livroBuscar} emprestimosFeitos={emprestimos} funcEmprestar={emprestar}></BookGrid>
       </div>
+      <ReservationPanel></ReservationPanel>
      </main>
     </>
   )
