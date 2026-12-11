@@ -2,7 +2,7 @@ import { useState } from 'react'
 import './index.css'
 import Header from './components/Header'
 import FilterBar from './components/FilterBar'
-// import BookGrid from './components/BookGrid'
+import BookGrid from './components/BookGrid'
 import LoanPanel from './components/LoanPanel'
 import ReservationPanel from './components/ReservationForm'
 // import Footer from './components/Footer'
@@ -29,7 +29,8 @@ function App() {
     <>
      <Header emprestimo={emprestimos.length}></Header>
      <main className='bg-gray-300'>
-      {<FilterBar generos={generos} generoBuscar={buscaGenero} setBuscaGenero={setBuscaGenero}></FilterBar>}
+      <FilterBar generos={generos} generoBuscar={buscaGenero} setBuscaGenero={setBuscaGenero}></FilterBar>
+      <BookGrid livros={livroBuscar} emprestimosFeitos={emprestimos} funcEmprestar={emprestar}></BookGrid>
      </main>
     </>
   )

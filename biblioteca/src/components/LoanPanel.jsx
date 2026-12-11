@@ -7,7 +7,7 @@ export default function LoanPanel ({emprestimosFeitos, devolucao}){
             </div>
                 {
                     emprestimosFeitos.length === 0 ? 
-                    <span className="text-sm/7">Nenhum emprestimo feito.</span> :
+                    <span className="text-sm/7">Nenhum Emprestimo feito.</span> :
                     <ul className="text-sm/7">
                         {emprestimosFeitos.map((livro) => (
                         <li key={livro.id}
@@ -16,7 +16,7 @@ export default function LoanPanel ({emprestimosFeitos, devolucao}){
                             <button
                             onClick={() => devolucao(livro.id)}
                             className=""
-                            >devolver</button>
+                            >Devolver</button>
                         </li>
                     ))}
                     </ul>
