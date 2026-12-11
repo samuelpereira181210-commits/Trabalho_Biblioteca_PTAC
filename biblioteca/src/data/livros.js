@@ -79,6 +79,15 @@ export const livros = [
         paginas: "336",
         disponivel: true
     },
+
+    {
+        id: 11,
+        titulo: "Absolute Batman - 06",
+        autor: "Scott Snyder",
+        genero:"HQs",
+        paginas: "48",
+        disponivel: true
+    },
 ]
 
-export const generos = ["Todos","Shonen", "Ficção científica", "Horror", "Mistério", "Seinen"]
+export const generos = ["Todos","Shonen","Seinen","Horror","Mistério","Ficção científica","HQs"]

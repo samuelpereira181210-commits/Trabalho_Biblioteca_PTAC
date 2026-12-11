@@ -26,8 +26,8 @@ export default function ReservationPanel (){
     }
 
     return (
-        <div className="flex flex-col justify-center items-center p-5 gap-5 bg-indigo-950">
-            <h1 className="text-3xl font-bold text-gray-200">Mande o seu email e concorra a vários livros e mangas do site!</h1>
+        <div className="flex flex-col justify-center items-center p-6 sm:p-8 gap-4 bg-red-900 border-t-4 border-amber-400">
+            <h1 className="text-xl sm:text-3xl font-bold text-amber-300">Mande o seu email e concorra a vários livros e mangas do site!</h1>
             <form onSubmit={enviar} noValidate>
                 <div className="flex gap-2">
                     <input 
@@ -38,7 +38,7 @@ export default function ReservationPanel (){
                     className="rounded bg-gray-100 text-gray-500 p-2" 
                 />
                 <button className="p-2 bg-yellow-400 rounded cursor-pointer">
-                    enviar
+                    Enviar
                 </button>
                 </div>
                 {checagem == 'erro' && ( <p className="text-sm text-red-600">Insira um email válido!</p>)}
