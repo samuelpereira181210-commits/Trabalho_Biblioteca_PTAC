@@ -2,7 +2,7 @@ import { useState } from "react"
 import { consultar } from "../lib/consulta"
 
 export default function BookCard ({livro, emprestimosFeitos, funcEmprestar}){
-    const { titulo, autor, genero, paginas, disponivel} = livro
+    const { titulo, autor, genero, paginas, disponivel, capa} = livro
     const botaoDesabilitado = !disponivel || emprestimosFeitos
     const botaoEmprestimo = emprestimosFeitos ? 'Já foi emprestado.' : disponivel ? 'Emprestar' : 'indisponível no momento.'
     const [consulta, setConsulta ] = useState(null)
@@ -15,15 +15,20 @@ export default function BookCard ({livro, emprestimosFeitos, funcEmprestar}){
 
 
     return (
-        <article className="group flex rounded-lg bg-white border-4 border-amber-300 border-t-4 p-4 shadow-sm hover:shadow-md hover:amber-400">
+        <article className="flex flex-col sm:flex-row items-center gap-4  rounded-lg bg-white border-4 border-amber-300 border-t-4 p-4 shadow-sm hover:shadow-md hover:amber-400">
             <div className="flex items-center justify-center">
-                <span className="text-2xl font-bold">Placeholder</span>
+                {capa ? (
+                    <img src={capa} alt={titulo} className="w-full h-full object-cover" />
+                ) : (
+                    <span className="text-lg font-bold text-red-900/50">Sem capa</span>
+                )}
             </div>
-            <div className="flex flex-col items-center">
-                <h2 className="font-semibold">{titulo}</h2>
-                <span>Autor: {autor}</span>
-                <span>Gênero: {genero}</span>
-                <span>Número de paginas: {paginas}</span>
+            <div className="flex flex-col items-start text-left gap-1 w-full">
+                <h2 className="text-ase sm:text-lg font-semibold">{titulo}</h2>
+                <span className="text-xs sm:text-sm">Autor: {autor}</span>
+                <span className="text-xs sm:text-sm">Gênero: {genero}</span>
+                <span className="text-xs sm:text-sm">Número de paginas: {paginas}</span>
+            <div className="flex flex-col gap w-full mt-auto pt2">    
                 <button
                 onClick={() => funcEmprestar(livro)}
                 disabled={botaoDesabilitado}
@@ -37,6 +42,7 @@ export default function BookCard ({livro, emprestimosFeitos, funcEmprestar}){
                 </button>
                 {consulta == true && <p className="text-sm text-green-400">*Disponível para Empréstimo</p>}
                 {consulta == false && <p className="text-sm text-red-400">*Indisponível no Momento</p>}
+            </div>
             </div>
         </article>
     )

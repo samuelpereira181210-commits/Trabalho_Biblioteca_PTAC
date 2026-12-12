@@ -5,7 +5,8 @@ export const livros = [
         autor: "Takeru Hokazono",
         genero: "Shonen",
         paginas: "232",
-        disponivel: true
+        disponivel: true,
+        capa: "https://d14d9vp3wdof84.cloudfront.net/image/589816272436/image_dok1u74r356ile9qkpqigkgv0k/-S897-f.webp"
     },
 
     {
@@ -14,7 +15,8 @@ export const livros = [
         autor: "Hiromu Arakawa",
         genero: "Shonen",
         paginas: "224",
-        disponivel: true
+        disponivel: true,
+        capa: "https://m.media-amazon.com/images/I/61McUesiHwL._AC_UF1000,1000_QL80_.jpg"
     },
 
     {
@@ -23,16 +25,18 @@ export const livros = [
         autor: "Hiromu Arakawa",
         genero: "Shonen",
         paginas: "240",
-        disponivel: true
+        disponivel: true,
+        capa:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfTqqD04Ou3-cBk5-D2lzggeS-0EUW3TqXzHeBpX4vfQ&s=10"
     },
 
     {
         id: 4,
-        titulo: "Steel Ball Run - vol 1",
+        titulo: "Steel Ball Run - vol 15",
         autor: "hiroriko Araki",
         genero: "Seinen",
         paginas: "320",
-        disponivel: false
+        disponivel: false,
+        capa:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ937SFCWb4w9C4OQArhZIOHmse6ZGmomTSvW6uEOeUhA&s=10"
     },
 
     {
@@ -41,7 +45,8 @@ export const livros = [
         autor: "Natsu Hyūga",
         genero: "Mistério",
         paginas: "296",
-        disponivel: true
+        disponivel: true,
+        capa:"https://m.media-amazon.com/images/I/91XRpMvHMQL._UF1000,1000_QL80_.jpg"
     },
 
     {
@@ -50,7 +55,8 @@ export const livros = [
         autor: "Yoshiki Tanaka/Hiromu Arakawa",
         genero: "Shonen",
         paginas: "192",
-        disponivel: true
+        disponivel: true,
+        capa:""
     },
 
     {
@@ -59,7 +65,8 @@ export const livros = [
         autor: "Yoshihiro Togashi",
         genero: "Shonen",
         paginas: "208",
-        disponivel: true
+        disponivel: true,
+        capa:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTiU4r7PVzfkyZas5LTfwnqe4ycZyz2MP3kaBGcldLPA&s=10"
     },
 
     {
@@ -68,7 +75,8 @@ export const livros = [
         autor: "Hidenori Kusaka/Mato",
         genero: "Shonen",
         paginas: "208",
-        disponivel: false
+        disponivel: false,
+        capa:""
     },
 
     {
@@ -77,7 +85,8 @@ export const livros = [
         autor: "Makoto Yukimura",
         genero: "Seinen",
         paginas: "336",
-        disponivel: true
+        disponivel: true,
+        capa:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTTuc-QgXyf2lE1dBHvsUp84S6e13gdWlOp-vEz-0TzA&s=10"
     },
 
     {
@@ -86,7 +95,8 @@ export const livros = [
         autor: "Scott Snyder",
         genero:"HQs",
         paginas: "48",
-        disponivel: true
+        disponivel: true,
+        capa:"https://panini.com.br/media/catalog/product/a/b/absolute_batman_006_variante_manga_page-0001.jpg"
     },
 ]
 

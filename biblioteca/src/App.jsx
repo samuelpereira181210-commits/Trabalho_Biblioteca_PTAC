@@ -10,8 +10,8 @@ import { generos, livros } from './data/livros'
 
 function App() {
   const [emprestimos, setEmprestimos] = useState([])
-  const [buscaGenero, setBuscaGenero] = useState('todos')
-  const livroBuscar = buscaGenero == 'todos' ? livros : livros.filter((L) => L.genero == buscaGenero)
+  const [buscaGenero, setBuscaGenero] = useState('Todos')
+  const livroBuscar = buscaGenero == 'Todos' ? livros : livros.filter((L) => L.genero == buscaGenero)
 
   function emprestar(livro){
     if (emprestimos.includes(livro)){
